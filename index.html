@@ -1,0 +1,826 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <!-- Makes the website responsive on phones, tablets, and desktops -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Helps old versions of Internet Explorer use the latest rendering engine -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <!-- Improves mobile browser behavior -->
+    <meta name="theme-color" content="#061120" />
+    <meta name="color-scheme" content="dark light" />
+
+    <!-- Provides a short website description for browsers and search engines -->
+    <meta
+      name="description"
+      content="Fernando Lozano Inc portfolio website built with HTML5, CSS3, Vanilla JavaScript, an embedded Waze live traffic map, compact Inter social links, and a horizontal Inter campus carousel."
+    />
+
+    <!-- Sets the browser tab title -->
+    <title>Fernando Lozano LLC</title>
+
+    <!-- Adds the favicon icon to the browser tab -->
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="assets/images/favicon/dark/favicon-32x32.png"
+    />
+
+    <!-- Connects the external CSS stylesheet -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- Main website header and navigation -->
+    <header class="site-header">
+      <nav class="navbar container" aria-label="Main navigation">
+        <!-- Website logo / brand name -->
+        <a class="logo" href="#home">Fernando Lozano LLC</a>
+
+        <!-- Mobile menu button -->
+        <button
+          class="menu-button"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-list"
+        >
+          <span></span><span></span><span></span>
+        </button>
+
+        <!-- Main navigation links -->
+        <ul class="nav-links" id="nav-list">
+          <li><a class="nav-link active" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#portfolio">Portfolio</a></li>
+          <li><a class="nav-link" href="#certificates">Certificates</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#blog">Blog</a></li>
+          <li><a class="nav-link" href="#traffic">Traffic</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+
+        <!-- Theme mode toggle button -->
+        <button
+          class="theme-toggle magnetic"
+          type="button"
+          aria-label="Toggle light mode"
+        >
+          ◐
+        </button>
+      </nav>
+    </header>
+
+    <!-- Main page content -->
+    <main>
+      <!-- Home hero section with video background -->
+      <section id="home" class="hero section-focusable">
+        <!-- Decorative video background -->
+        <div class="hero-media" aria-hidden="true">
+          <video
+            class="hero-video"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="auto"
+          >
+            <source src="assets/videos/home-video.mp4" type="video/mp4" />
+          </video>
+
+          <!-- Dark overlay for better text readability -->
+          <div class="hero-overlay"></div>
+
+          <!-- Decorative gradient effects -->
+          <div class="hero-gradient hero-gradient-one"></div>
+          <div class="hero-gradient hero-gradient-two"></div>
+        </div>
+
+        <!-- Hero text and image layout -->
+        <div class="container hero-layout">
+          <!-- Main introduction text -->
+          <div class="hero-copy">
+            <p class="eyebrow reveal fade-down">S-Corporation</p>
+            <h1 class="hero-title reveal fade-up">Fernando<br />Lozano LLC</h1>
+
+            <p class="hero-subtitle reveal fade-up delay-1">
+              HTML5, CSS3, and JavaScript portfolio experience.
+            </p>
+
+            <p class="lead reveal fade-up delay-2">
+              A web development portfolio created to demonstrate continuous
+              learning, professional discipline, and practical skills in HTML5,
+              CSS3, JavaScript, responsive design, and modern front-end
+              structure.
+            </p>
+
+            <!-- Hero action buttons -->
+            <div class="hero-actions reveal fade-up delay-3">
+              <a class="button primary magnetic" href="#portfolio">
+                View Portfolio
+              </a>
+
+              <a class="button secondary magnetic" href="#contact">
+                Contact Me
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero profile image -->
+          <figure class="hero-card reveal zoom-in delay-2">
+            <div class="image-frame floating-card">
+              <img
+                class="profile-image"
+                src="assets/images/profile4.png"
+                alt="Featured profile visual for Fernando Lozano Inc"
+              />
+            </div>
+          </figure>
+        </div>
+
+        <!-- Scroll indicator link -->
+        <a
+          class="scroll-indicator magnetic"
+          href="#about"
+          aria-label="Scroll to About section"
+        >
+          <span></span>
+        </a>
+      </section>
+
+      <!-- About section -->
+      <section id="about" class="section alt section-focusable">
+        <div class="container two-column">
+          <!-- About text content -->
+          <div class="about-content reveal fade-up">
+            <p class="eyebrow">About Me</p>
+
+            <h2>Web Application Designer and Developer</h2>
+
+            <p>
+              Modern web applications have been being designed and developed
+              through semantic HTML5, organized CSS3, and Vanilla JavaScript,
+              with careful attention being given to clean structure, responsive
+              layouts, smooth visual motion, and user-friendly interfaces across
+              different screen sizes and devices.
+            </p>
+
+            <p>
+              This portfolio has been being shaped through continuous learning,
+              academic discipline, and practical front-end implementation. Each
+              section has been being built to demonstrate strong coding habits,
+              accessibility awareness, visual consistency, and a professional
+              understanding of how websites are structured, styled, and made
+              interactive.
+            </p>
+
+            <p>
+              Unnecessary frameworks and external libraries have been being
+              avoided throughout the project. The website has been being
+              developed mainly with HTML5, CSS3, and Vanilla JavaScript, while
+              external map services have been being used only for the live
+              traffic section.
+            </p>
+          </div>
+
+          <!-- About feature cards -->
+          <div class="stack-grid">
+            <article class="info-card reveal fade-left delay-1 magnetic">
+              <h3>Semantic HTML5</h3>
+              <p>
+                Page content has been being organized through meaningful
+                elements such as header, nav, main, section, article, and
+                footer, so readability, accessibility, document structure, and
+                long-term maintenance have been being improved.
+              </p>
+            </article>
+
+            <article class="info-card reveal fade-left delay-2 magnetic">
+              <h3>CSS3 Motion</h3>
+              <p>
+                Transitions, transforms, keyframes, flexbox, grid, overlays, and
+                responsive units have been being applied to create layouts that
+                feel dynamic, polished, and visually consistent across different
+                screen resolutions.
+              </p>
+            </article>
+
+            <article class="info-card reveal fade-left delay-3 magnetic">
+              <h3>Vanilla JavaScript</h3>
+              <p>
+                Interactivity has been being added with clean JavaScript,
+                including smooth navigation, section-based animations, active
+                menu behavior, scroll effects, and basic form interaction
+                without heavy framework dependency.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Portfolio section -->
+      <section id="portfolio" class="section section-focusable">
+        <div class="container">
+          <!-- Portfolio section heading -->
+          <div class="section-heading center reveal fade-up">
+            <p class="eyebrow">Portfolio</p>
+            <h2>Projects and visual practice</h2>
+            <p>
+              Animated cards with hover elevation, image zoom, and staggered
+              entrance effects.
+            </p>
+          </div>
+
+          <!-- Portfolio project cards -->
+          <div class="card-grid">
+            <article class="card reveal fade-up delay-1 magnetic">
+              <div class="media-wrap">
+                <img
+                  src="assets/images/game-ach.png"
+                  alt="Game achievement UI preview"
+                />
+              </div>
+              <h3>Game Achievements UI</h3>
+              <p>
+                A racing game interface concept, It shows speed, position, and
+                progress, Built to practice visual UI composition..
+              </p>
+            </article>
+
+            <article class="card reveal fade-up delay-2 magnetic">
+              <div class="media-wrap">
+                <img
+                  src="assets/images/movie-emb.png"
+                  alt="Movie review layout preview"
+                />
+              </div>
+              <h3>Movie Review Layout</h3>
+              <p>
+                A movie review card layout, It highlights poster-style visuals,
+                Designed for media content presentation..
+              </p>
+            </article>
+
+            <article class="card reveal fade-up delay-3 magnetic">
+              <div class="media-wrap">
+                <img
+                  src="assets/images/profile3.png"
+                  alt="Portfolio visual preview"
+                />
+              </div>
+              <h3>Personal Portfolio</h3>
+              <p>
+                An industrial monitoring interface, It shows pumps, gauges, and
+                system data, Designed for process control visualization.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Certificates section -->
+      <section id="certificates" class="section alt section-focusable">
+        <div class="container">
+          <!-- Certificates section heading -->
+          <div class="section-heading center reveal fade-up">
+            <p class="eyebrow">Certificates</p>
+            <h2>Learning milestones</h2>
+            <p>
+              This section uses rotating card reveals and image hover animation.
+            </p>
+          </div>
+
+          <!-- Certificate cards -->
+          <div class="card-grid">
+            <article class="card reveal rotate-in delay-1 magnetic">
+              <div class="media-wrap">
+                <img
+                  src="assets/images/certificates.png"
+                  alt="certificates certificate preview"
+                />
+              </div>
+              <h3>Certificates CSS</h3>
+              <p>
+                Front-end fundamentals focused on styling and web interface
+                structure.
+              </p>
+            </article>
+
+            <article class="card reveal rotate-in delay-2 magnetic">
+              <div class="media-wrap">
+                <img
+                  src="assets/images/logo-light.png"
+                  alt="Responsive design certificate placeholder"
+                />
+              </div>
+              <h3>Responsive Web Design</h3>
+              <p>
+                Prepared space for responsive layout achievements and front-end
+                study material.
+              </p>
+            </article>
+
+            <article class="card reveal rotate-in delay-3 magnetic">
+              <div class="media-wrap">
+                <img
+                  src="assets/images/profile5.png"
+                  alt="JavaScript practice preview"
+                />
+              </div>
+              <h3>JavaScript Practice</h3>
+              <p>
+                Practice area for interactive web exercises and interface
+                behavior.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills section -->
+      <section id="skills" class="section section-focusable">
+        <div class="container skills-showcase">
+          <!-- Skills section text -->
+          <div class="section-heading center reveal fade-up">
+            <p class="eyebrow">Skills</p>
+            <h2>Core front-end technologies.</h2>
+            <p>
+              The skills section now presents animated technology icons instead
+              of percentage bars. This matches the project stack: HTML5, CSS3,
+              and Vanilla JavaScript.
+            </p>
+          </div>
+
+          <!-- Animated technology icon cards -->
+          <div class="tech-icons-grid" aria-label="Front-end technology icons">
+            <article class="tech-card reveal fade-up delay-1">
+              <div class="tech-icon html5-icon" aria-hidden="true">
+                <span class="tech-icon-label">5</span>
+              </div>
+              <h3>HTML5</h3>
+              <p>
+                Semantic structure, accessibility, headings, sections, and clean
+                document organization.
+              </p>
+            </article>
+
+            <article class="tech-card reveal fade-up delay-2">
+              <div class="tech-icon css3-icon" aria-hidden="true">
+                <span class="tech-icon-label">3</span>
+              </div>
+              <h3>CSS3</h3>
+              <p>
+                Responsive layouts, Flexbox, Grid, transitions, animations, and
+                visual presentation.
+              </p>
+            </article>
+
+            <article class="tech-card reveal fade-up delay-3">
+              <div class="tech-icon js-icon" aria-hidden="true">
+                <span class="tech-icon-label">JS</span>
+              </div>
+              <h3>JavaScript</h3>
+              <p>
+                Interactive navigation, theme control, carousel behavior, and
+                dynamic user experience.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Blog section -->
+      <section id="blog" class="section alt section-focusable">
+        <div class="container">
+          <!-- Blog section heading -->
+          <div class="section-heading center reveal fade-up">
+            <p class="eyebrow">Blog</p>
+            <h2>Review-style visual entries</h2>
+            <p>Timeline-style blocks animate from alternating directions.</p>
+          </div>
+
+          <!-- Blog timeline cards -->
+          <div class="timeline">
+            <article class="timeline-item reveal fade-right delay-1 magnetic">
+              <div class="timeline-media">
+                <img
+                  src="assets/images/movie-emb.png"
+                  alt="Barbie review preview"
+                />
+              </div>
+              <div class="timeline-content">
+                <h3>Embestida (2026)</h3>
+                <p>
+                  A movie review layout designed to highlight strong visuals,
+                  dramatic composition, and content hierarchy. The project
+                  presents a cinematic poster style with a clean description
+                  area for entertainment-based content. It demonstrates how web
+                  design can combine images, typography, and spacing to create
+                  an engaging media presentation.
+                </p>
+              </div>
+            </article>
+
+            <article class="timeline-item reveal fade-left delay-2 magnetic">
+              <div class="timeline-media">
+                <img
+                  src="assets/images/profile3.png"
+                  alt="Evangelion review preview"
+                />
+              </div>
+              <div class="timeline-content">
+                <h3>Industry 4.0</h3>
+                <p>
+                  A process monitoring interface inspired by industrial control
+                  systems and plant supervision dashboards. The design shows
+                  pipelines, pumps, gauges, charts, and system indicators used
+                  to monitor complex operations. This project demonstrates how
+                  visual structure can help users understand technical data in a
+                  clear and organized way.
+                </p>
+              </div>
+            </article>
+
+            <article class="timeline-item reveal fade-right delay-3 magnetic">
+              <div class="timeline-media">
+                <img
+                  src="assets/images/game-ach.png"
+                  alt="Grand Budapest review preview"
+                />
+              </div>
+              <div class="timeline-content">
+                <h3>The Grand Budapest Hotel</h3>
+                <p>
+                  A racing-game interface concept focused on visual feedback,
+                  speed, and player achievement tracking. The design presents
+                  game progress, position, timing, and performance indicators in
+                  a dynamic layout. This project demonstrates how HTML and CSS
+                  can be used to recreate an energetic gaming dashboard
+                  experience.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Puerto Rico live traffic section -->
+      <section id="traffic" class="section alt section-focusable">
+        <div class="container">
+          <!-- Traffic section heading -->
+          <div class="section-heading center reveal fade-up">
+            <p class="eyebrow">Live Traffic</p>
+            <h2>Real-Time Traffic Map of Puerto Rico</h2>
+            <p>
+              A Waze Live Map has been embedded to show current traffic
+              conditions in Puerto Rico. Additional links have been provided to
+              open Waze or Google Maps in a new tab.
+            </p>
+          </div>
+
+          <!-- Waze iframe map card: this card is intentionally always visible so the map does not disappear during navigation animations. -->
+          <div class="traffic-map-card">
+            <iframe
+              class="traffic-map-frame"
+              src="https://embed.waze.com/iframe?zoom=9&lat=18.2208&lon=-66.5901&pin=1"
+              title="Mapa de tráfico en vivo de Puerto Rico en Waze"
+              loading="eager"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+
+          <!-- External map buttons -->
+          <div
+            class="traffic-actions reveal fade-up delay-2"
+            aria-label="Abrir mapas de tráfico en una pestaña nueva"
+          >
+            <a
+              class="button primary traffic-link"
+              href="https://www.waze.com/live-map"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Open Waze Live Map
+            </a>
+
+            <a
+              class="button ghost traffic-link"
+              href="https://www.google.com/maps/@18.2208,-66.5901,9z/data=!5m1!1e1"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Open today, tráffic en Google Maps
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact section -->
+      <section id="contact" class="section section-focusable">
+        <div class="container contact-layout">
+          <!-- Contact information text -->
+          <div class="section-heading reveal fade-right">
+            <p class="eyebrow">Contact</p>
+            <h2>Let’s start a conversation.</h2>
+            <p>
+              This form is currently local only. It does not send data anywhere
+              yet because it is not connected to a backend, email API, or
+              server-side script.
+            </p>
+
+            <!-- Official Inter social media links -->
+            <div class="social-contact-card reveal fade-up delay-1">
+              <h3>Inter social media</h3>
+              <p>Institutional links in a compact format.</p>
+
+              <div
+                class="social-links social-links-compact"
+                aria-label="Official Inter social media links"
+              >
+                <a
+                  class="social-link magnetic"
+                  href="https://x.com/interocs"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Open Universidad Interamericana on X"
+                  title="X"
+                  data-social-name="X"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M18.9 2h3.3l-7.2 8.2L23.5 22h-6.7l-5.2-6.8L5.6 22H2.3l7.7-8.8L1.8 2h6.9l4.7 6.2L18.9 2Zm-1.2 17.9h1.8L7.7 4H5.8l11.9 15.9Z"
+                    />
+                  </svg>
+                  <span class="sr-only">X</span>
+                </a>
+
+                <a
+                  class="social-link magnetic"
+                  href="https://www.facebook.com/intermetro/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Open Inter Metro on Facebook"
+                  title="Facebook"
+                  data-social-name="Facebook"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M14 8.4V6.6c0-.9.2-1.4 1.4-1.4H17V2.1C16.2 2 15.4 2 14.6 2c-2.7 0-4.5 1.6-4.5 4.6v1.8H7v3.5h3.1V22H14V11.9h2.8l.5-3.5H14Z"
+                    />
+                  </svg>
+                  <span class="sr-only">Facebook</span>
+                </a>
+
+                <a
+                  class="social-link magnetic"
+                  href="https://www.instagram.com/interpuertorico/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Open Inter Puerto Rico on Instagram"
+                  title="Instagram"
+                  data-social-name="Instagram"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2Zm0 2A3.8 3.8 0 0 0 4 7.8v8.4A3.8 3.8 0 0 0 7.8 20h8.4a3.8 3.8 0 0 0 3.8-3.8V7.8A3.8 3.8 0 0 0 16.2 4H7.8Zm8.9 2.1a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4ZM12 7.4a4.6 4.6 0 1 1 0 9.2 4.6 4.6 0 0 1 0-9.2Zm0 2a2.6 2.6 0 1 0 0 5.2 2.6 2.6 0 0 0 0-5.2Z"
+                    />
+                  </svg>
+                  <span class="sr-only">Instagram</span>
+                </a>
+
+                <a
+                  class="social-link magnetic"
+                  href="https://www.youtube.com/@InterMetro"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Open Inter Metro on YouTube"
+                  title="YouTube"
+                  data-social-name="YouTube"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M21.6 7.2a3 3 0 0 0-2.1-2.1C17.6 4.6 12 4.6 12 4.6s-5.6 0-7.5.5a3 3 0 0 0-2.1 2.1C2 9.1 2 12 2 12s0 2.9.4 4.8a3 3 0 0 0 2.1 2.1c1.9.5 7.5.5 7.5.5s5.6 0 7.5-.5a3 3 0 0 0 2.1-2.1c.4-1.9.4-4.8.4-4.8s0-2.9-.4-4.8ZM10 15.3V8.7l5.7 3.3-5.7 3.3Z"
+                    />
+                  </svg>
+                  <span class="sr-only">YouTube</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact form -->
+          <form class="contact-form reveal fade-left" novalidate>
+            <!-- Name input field -->
+            <div class="field reveal fade-up delay-1">
+              <label for="name">Name</label>
+              <input
+                id="name"
+                name="name"
+                type="text"
+                autocomplete="name"
+                required
+              />
+            </div>
+
+            <!-- Email input field -->
+            <div class="field reveal fade-up delay-2">
+              <label for="email">Email</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                required
+              />
+            </div>
+
+            <!-- Message textarea field -->
+            <div class="field reveal fade-up delay-3">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                required
+              ></textarea>
+            </div>
+
+            <!-- Form submit button -->
+            <div class="reveal fade-up delay-4">
+              <button class="button primary magnetic" type="submit">
+                Submit
+              </button>
+            </div>
+
+            <!-- Dynamic form message from JavaScript -->
+            <p class="form-message" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Website footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-heading reveal fade-up">
+          <p class="eyebrow">
+            This Page Had Been Sponsored by All Inter Campuses
+          </p>
+          <h2>Inter American University of Puerto Rico</h2>
+          <p>
+            Quick access had been provided to the main campuses of the Inter
+            American University of Puerto Rico. Optometry, Aviation, and Law had
+            been excluded according to the project requirements.
+          </p>
+        </div>
+        <div
+          class="campus-carousel reveal fade-up delay-1"
+          aria-label="Inter campus links carousel"
+        >
+          <button
+            class="campus-arrow campus-arrow-left"
+            type="button"
+            aria-label="Mover recintos hacia la izquierda"
+            data-campus-scroll="left"
+          >
+            <span aria-hidden="true">‹</span>
+          </button>
+
+          <div
+            class="campus-track"
+            tabindex="0"
+            aria-label="Recintos Inter en una sola fila"
+          >
+            <a
+              class="campus-card magnetic"
+              href="https://aguadilla.inter.edu/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>Campus</span>
+              <strong>Aguadilla</strong>
+            </a>
+
+            <a
+              class="campus-card magnetic"
+              href="https://arecibo.inter.edu/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>Campus</span>
+              <strong>Arecibo</strong>
+            </a>
+
+            <a
+              class="campus-card magnetic"
+              href="https://www.br.inter.edu/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>Campus</span>
+              <strong>Barranquitas</strong>
+            </a>
+
+            <a
+              class="campus-card magnetic"
+              href="https://bayamon.inter.edu/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>Campus</span>
+              <strong>Bayamón</strong>
+            </a>
+
+            <a
+              class="campus-card magnetic"
+              href="https://fajardo.inter.edu/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>Campus</span>
+              <strong>Fajardo</strong>
+            </a>
+
+            <a
+              class="campus-card magnetic"
+              href="https://guayama.inter.edu/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>Campus</span>
+              <strong>Guayama</strong>
+            </a>
+
+            <a
+              class="campus-card magnetic"
+              href="https://metro.inter.edu/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>Campus</span>
+              <strong>Metro</strong>
+            </a>
+
+            <a
+              class="campus-card magnetic"
+              href="https://ponce.inter.edu/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>Campus</span>
+              <strong>Ponce</strong>
+            </a>
+
+            <a
+              class="campus-card magnetic"
+              href="https://sg.inter.edu/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>Campus</span>
+              <strong>San Germán</strong>
+            </a>
+          </div>
+
+          <button
+            class="campus-arrow campus-arrow-right"
+            type="button"
+            aria-label="Mover recintos hacia la derecha"
+            data-campus-scroll="right"
+          >
+            <span aria-hidden="true">›</span>
+          </button>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-brand">
+            <h3>Fernando Lozano LLC</h3>
+            <p>
+              A modern web portfolio built with semantic HTML5, CSS3,
+              JavaScript, interactive media, live traffic tools, and responsive
+              design practices.
+            </p>
+          </div>
+
+          <div class="footer-meta">
+            <p>
+              Designed and developed as a professional web application project.
+            </p>
+            <p class="copyright">
+              © <span id="year"></span> Fernando Lozano LLC. All rights
+              reserved.
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Connects the external JavaScript file -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
